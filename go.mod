@@ -2,6 +2,6 @@ module thde.io/rulefiles
 
 go 1.26.5
 
-require golang.org/x/net v0.63.0
+require golang.org/x/net v0.65.0
 
-require golang.org/x/text v0.44.0 // indirect
+require golang.org/x/text v0.45.0 // indirect
